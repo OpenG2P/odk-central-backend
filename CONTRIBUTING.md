@@ -20,7 +20,7 @@ Please see the [project README](https://github.com/getodk/central-backend#settin
 
 ### OpenID Connect
 
-If you want to use OpenID Connect instead of username/password for authentication in development:
+If you want to use OpenID Connect for authentication in development:
 
 Instead of `make dev`, run both `make dev-oidc` and `make fake-oidc-server`.
 
